@@ -1,0 +1,9 @@
+[package]
+name = "wgputest"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+wgpu = "26.0.1"
+env_logger = "0.11.8"
+pollster = "0.4"
